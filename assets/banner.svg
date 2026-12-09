@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Faster Horse</title>
+  <desc id="desc">Build the car, not a faster horse.</desc>
+  <rect width="1200" height="360" fill="#151515"/>
+  <path d="M72 66h54" stroke="#FF5A1F" stroke-width="8"/>
+  <text x="72" y="168" fill="#F4EDE0" font-family="system-ui, sans-serif" font-size="72" font-weight="900" letter-spacing="-2">FASTER HORSE</text>
+  <text x="76" y="222" fill="#A5A5A5" font-family="system-ui, sans-serif" font-size="25" font-weight="500" letter-spacing=".2">Build the car, not a faster horse.</text>
+  <g transform="translate(815 34) scale(1.2)">
+    <path fill="#F4EDE0" d="M57 195 68 139 54 94 84 103 100 54 139 72 180 67 167 91 197 112 175 129 182 157 155 166 144 205 117 184 91 205 88 178Z"/>
+    <path fill="#151515" d="m92 109 18-28 23 11 23-4-17 24 23 10-27 4-15 19-15-17-28 6 17-16Z"/>
+    <path fill="#FF5A1F" d="m77 153 50-18 39 1-27 12-40 2-26 19Z"/>
+    <circle cx="155" cy="110" r="5" fill="#151515"/>
+    <path d="M177 196h126" fill="none" stroke="#FF5A1F" stroke-width="7" stroke-linecap="square"/>
+    <path d="M200 215h103" fill="none" stroke="#A5A5A5" stroke-width="2" stroke-linecap="square"/>
+  </g>
+</svg>
