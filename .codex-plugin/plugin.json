@@ -1,0 +1,19 @@
+{
+  "name": "faster-horse",
+  "version": "0.1.0",
+  "description": "Solve the problem behind the prompt.",
+  "skills": "./skills/",
+  "hooks": "./hooks/lifecycle.json",
+  "interface": {
+    "displayName": "Faster Horse",
+    "shortDescription": "Intent-driven engineering",
+    "longDescription": "Find the need behind the prompt and deliver useful, verified progress.",
+    "developerName": "Nicolas25vlad",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions",
+      "Lifecycle hooks"
+    ],
+    "brandColor": "#FF5A1F"
+  }
+}

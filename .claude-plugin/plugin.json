@@ -1,0 +1,6 @@
+{
+  "name": "faster-horse",
+  "version": "0.1.0",
+  "description": "Solve the problem behind the prompt.",
+  "hooks": "./hooks/lifecycle.json"
+}

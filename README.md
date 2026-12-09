@@ -10,13 +10,28 @@ Sometimes you ask for a faster horse because you don't know a car is possible.
 
 **Faster Horse** is an Agent Skill that helps AI agents look past a proposed implementation, recognize the desired outcome, and choose a better route when the evidence supports one. It also helps you write prompts that give agents room to do that.
 
-It is not another orchestration framework. It is one skill, with no runtime dependencies.
+It is not another orchestration framework. It is one skill, with no runtime dependencies. Optional lifecycle hooks use Node.js without third-party packages.
 
 ## Install
 
 Copy `skills/faster-horse/` into the skill directory supported by your agent. For an agent without skill support, use the compact instructions in [AGENTS.md](AGENTS.md).
 
 OMP users can load it with `read("skill://faster-horse")`.
+
+### Automatic activation (optional)
+
+Install the plugin or Pi package to inject the same canonical skill automatically. Start a fresh session after installation. Node.js must be available on PATH.
+
+| Host | Installation |
+| --- | --- |
+| Oh My Pi | `omp plugin marketplace add Nicolas25vlad/faster-horse` then `omp plugin install faster-horse@faster-horse` |
+| Pi | `pi install git:github.com/Nicolas25vlad/faster-horse` |
+| Claude Code | `/plugin marketplace add Nicolas25vlad/faster-horse` then `/plugin install faster-horse@faster-horse` |
+| Codex | `codex plugin marketplace add Nicolas25vlad/faster-horse` then `codex plugin add faster-horse@faster-horse`; review and trust hooks via `/hooks` |
+
+Pi/OMP: `/faster-horse on`, `/faster-horse off`, `/faster-horse status`. The mode is session-scoped and follows saved session entries on resume. For Claude/Codex, launch a new session with `FASTER_HORSE=0` to disable automatic injection. Disabling does not erase instructions already in conversation history. Existing subagents receive the skill where the host supports `SubagentStart`; none are created by the plugin.
+
+The adapters only read the packaged skill and inject context; no telemetry, remote requests, project edits, or additional model calls. Host compatibility must be verified against installed versions. Run `npm test` for local hook and mocked Pi/OMP tests.
 
 ## Use
 
