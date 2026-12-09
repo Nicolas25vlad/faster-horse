@@ -1,0 +1,21 @@
+{
+  "name": "faster-horse",
+  "interface": {
+    "displayName": "Faster Horse"
+  },
+  "plugins": [
+    {
+      "name": "faster-horse",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Nicolas25vlad/faster-horse.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

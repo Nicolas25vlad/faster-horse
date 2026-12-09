@@ -1,0 +1,15 @@
+{
+  "name": "faster-horse",
+  "description": "Intent-driven engineering skill",
+  "owner": {
+    "name": "Nicolas25vlad"
+  },
+  "plugins": [
+    {
+      "name": "faster-horse",
+      "source": "./",
+      "description": "Solve the problem behind the prompt.",
+      "category": "productivity"
+    }
+  ]
+}

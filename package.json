@@ -1,0 +1,19 @@
+{
+  "name": "faster-horse",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Intent-driven agent skill and optional lifecycle hooks",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./pi-extension/index.js"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  }
+}
