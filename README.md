@@ -53,6 +53,8 @@ Read the [skill](skills/faster-horse/SKILL.md), [rationale](docs/rationale.md), 
 
 ## Status
 
-Experimental v0.1. The principles are a hypothesis about improving agent autonomy, not a demonstrated benchmark result. Contributions and reproducible comparisons are welcome.
+Experimental v0.1. The principles are a hypothesis about improving agent autonomy, not a demonstrated benchmark result.
+
+Try the [lightweight A/B evaluation](examples/evaluation.md) with your own model, harness and project. Compare useful artifacts, time to first result, token consumption, interruptions and constraint violations against a baseline without the skill. Contributions and reproducible comparisons are welcome.
 
 MIT licensed.
